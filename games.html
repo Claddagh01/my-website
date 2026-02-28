@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Claddagh — Games</title>
+    <style>
+      :root{--bg:#071029;--card:#0b1220;--btn:#7cc7ff;--muted:#9aa4b2}
+      *{box-sizing:border-box}
+      body{margin:0;min-height:100vh;background:linear-gradient(180deg,#071029 0%,#0f1724 100%);font-family:system-ui,Segoe UI,Roboto,Arial;color:#fff;display:flex;align-items:center;justify-content:center}
+      .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;width:min(920px,92%);padding:28px}
+      a.card{display:flex;align-items:center;justify-content:center;padding:18px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);text-decoration:none;color:#05202a;background:var(--btn);font-weight:700}
+      a.card:focus{outline:3px solid rgba(124,199,255,0.22);outline-offset:6px}
+      .top{display:flex;justify-content:center;margin-bottom:6px}
+      .back{position:fixed;left:14px;top:14px;padding:10px 12px;border-radius:8px;background:rgba(255,255,255,0.03);color:var(--muted);text-decoration:none}
+      .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    </style>
+  </head>
+  <body>
+    <a href="index.html" class="back">← Home</a>
+    <main style="width:100%">
+      <div class="grid" role="navigation" aria-label="External games">
+        <a class="card" href="https://hammerhead-shark.wifizone.org/" target="_blank" rel="noopener noreferrer" aria-label="Rammerhead browser(hammerhead-shark.wifizone.org)">Rammerhead browser(hammerhead-shark.wifizone.org)</a>
+        <a class="card" href="1" target="_blank" rel="noopener noreferrer" aria-label="Cool Math Games">CoolMath</a>
+        <a class="card" href="1" target="_blank" rel="noopener noreferrer" aria-label="Miniclip">Miniclip</a>
+        <a class="card" href="1" target="_blank" rel="noopener noreferrer" aria-label="Kongregate">Kongregate</a>
+        <a class="card" href="1" target="_blank" rel="noopener noreferrer" aria-label="Poki">Poki</a>
+      </div>
+    </main>
+  </body>
+</html>
